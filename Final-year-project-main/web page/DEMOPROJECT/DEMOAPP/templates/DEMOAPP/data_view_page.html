@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+
+<head>
+    <meta charset="UTF-8">
+    <title>FYP</title>
+     <style>
+        table,th,td {border: 1px solid black;}
+        body{
+        background-image: url('../static/cor.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;heigth:100%}
+
+    </style>
+
+
+</head>
+<body>
+{% csrf_token %}
+<!--<img src="../static/image/Albania_gdp.jpg">-->
+{% for image in images %}
+
+<img  src="{{MEDIA_URL}}../static/graph/{{image}}">
+{% endfor %}
+
+
+
+
+
+</body>
+
+
+</body>
+</html>
